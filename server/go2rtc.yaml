@@ -1,0 +1,16 @@
+# Пример: две камеры. Для каждой — основной поток и подпоток (_sub).
+# IP камер — это адреса в ВАШЕЙ домашней сети, сервер должен стоять дома.
+api:
+  listen: "127.0.0.1:1984"   # веб-интерфейс только локально
+rtsp:
+  listen: ":8554"            # сюда подключается приложение
+
+streams:
+  door:
+    - rtsp://admin:ПАРОЛЬ@192.168.1.10:554/cam/realmonitor?channel=1&subtype=0
+  door_sub:
+    - rtsp://admin:ПАРОЛЬ@192.168.1.10:554/cam/realmonitor?channel=1&subtype=1
+  yard:
+    - rtsp://admin:ПАРОЛЬ@192.168.1.11:554/cam/realmonitor?channel=1&subtype=0
+  yard_sub:
+    - rtsp://admin:ПАРОЛЬ@192.168.1.11:554/cam/realmonitor?channel=1&subtype=1

@@ -1,0 +1,72 @@
+# Регистратор на 16 каналов. Замените IP_РЕГИСТРАТОРА и ПАРОЛЬ:
+#   sed -i 's/IP_РЕГИСТРАТОРА/192.168.1.50/g; s/ПАРОЛЬ/ваш_пароль/g' go2rtc.yaml
+api:
+  listen: "127.0.0.1:1984"
+rtsp:
+  listen: ":8554"
+
+streams:
+  cam1:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=1&subtype=0
+  cam1_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=1&subtype=1
+  cam2:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=2&subtype=0
+  cam2_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=2&subtype=1
+  cam3:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=3&subtype=0
+  cam3_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=3&subtype=1
+  cam4:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=4&subtype=0
+  cam4_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=4&subtype=1
+  cam5:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=5&subtype=0
+  cam5_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=5&subtype=1
+  cam6:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=6&subtype=0
+  cam6_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=6&subtype=1
+  cam7:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=7&subtype=0
+  cam7_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=7&subtype=1
+  cam8:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=8&subtype=0
+  cam8_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=8&subtype=1
+  cam9:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=9&subtype=0
+  cam9_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=9&subtype=1
+  cam10:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=10&subtype=0
+  cam10_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=10&subtype=1
+  cam11:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=11&subtype=0
+  cam11_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=11&subtype=1
+  cam12:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=12&subtype=0
+  cam12_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=12&subtype=1
+  cam13:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=13&subtype=0
+  cam13_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=13&subtype=1
+  cam14:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=14&subtype=0
+  cam14_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=14&subtype=1
+  cam15:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=15&subtype=0
+  cam15_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=15&subtype=1
+  cam16:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=16&subtype=0
+  cam16_sub:
+    - rtsp://admin:ПАРОЛЬ@IP_РЕГИСТРАТОРА:554/cam/realmonitor?channel=16&subtype=1
